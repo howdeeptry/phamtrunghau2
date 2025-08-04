@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin cá nhân của tôi</title>
+    <!-- Tailwind CSS CDN for easy styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Inter (default font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a; /* Nền đen đậm */
+            color: #e0e0e0; /* Chữ màu xám nhạt để dễ đọc trên nền đen */
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: #2a2a2a; /* Nền xám đen cho container chính */
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Bóng đổ đậm hơn */
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #ef4444; /* Viền đỏ nổi bật (red-500) */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        .section-title {
+            color: #ef4444; /* Màu đỏ nổi bật cho tiêu đề phần (red-500) */
+            font-weight: 700;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #dc2626; /* Viền đỏ đậm hơn (red-600) */
+            padding-bottom: 0.5rem;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.75rem;
+        }
+        .contact-icon {
+            width: 20px;
+            height: 20px;
+            margin-right: 0.75rem;
+            color: #ef4444; /* Màu đỏ cho icon liên hệ (red-500) */
+        }
+        .text-red-link {
+            color: #ef4444; /* Màu đỏ cho liên kết */
+        }
+        .text-red-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="p-4">
+    <!-- Banner Section -->
+    <div class="w-full bg-black text-red-500 text-center py-6 mb-8 rounded-lg shadow-lg border-b-4 border-red-700">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold uppercase tracking-widest">GDV PHẠM TRUNG HẬU</h1>
+    </div>
+
+    <div class="container">
+        <!-- Profile Section -->
+        <div class="flex flex-col items-center mb-8">
+            <!-- Updated image source to the Kaito Kid GIF from the provided URL -->
+            <img src="https://chisworldcom.wordpress.com/wp-content/uploads/2016/12/kid-1.gif" alt="Ảnh đại diện của Hậu" class="profile-pic mb-4">
+            <h1 class="text-4xl font-bold text-gray-100 mb-2">Hậu</h1>
+            <p class="text-lg text-gray-300 text-center">Chào mừng bạn đến với trang cá nhân của Hậu!</p>
+        </div>
+
+        <!-- About Me Section -->
+        <div class="mb-8">
+            <h2 class="text-2xl section-title">Giới thiệu về Hậu</h2>
+            <p class="text-gray-300 leading-relaxed">
+                Đây là **GDV cọc 100m Checkscam.vn**, một cái tên không còn xa lạ gì trong giới buôn bán tài khoản game. Hậu nổi tiếng là một người cực kỳ **uy tín và đáng tin cậy**, luôn đặt sự an toàn và lợi ích của khách hàng lên hàng đầu trong mọi giao dịch. Với kinh nghiệm dày dặn trong ngành, anh ấy đã xây dựng được một thương hiệu vững chắc dựa trên sự minh bạch và chuyên nghiệp.
+                <br><br>
+                Mục tiêu của Hậu là tạo ra một môi trường giao dịch lành mạnh, nơi cộng đồng game thủ có thể yên tâm mua bán mà không phải lo lắng về những rủi ro lừa đảo. Anh ấy luôn nỗ lực kiểm tra kỹ lưỡng nguồn gốc tài khoản và hỗ trợ tận tình từ A đến Z, đảm bảo mọi người đều nhận được dịch vụ tốt nhất. Sự tin tưởng của khách hàng chính là động lực lớn nhất giúp Hậu không ngừng phát triển và hoàn thiện mỗi ngày.
+            </p>
+        </div>
+
+        <!-- Contact Information Section -->
+        <div class="mb-8">
+            <h2 class="text-2xl section-title">Thông tin liên hệ</h2>
+            <div class="space-y-3">
+                <div class="contact-item">
+                    <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-4 4v7a2 2 0 01-2 2H7a2 2 0 01-2-2v-7m-4-4h14a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z"></path></svg>
+                    <a href="mailto:phamtrunghau231@gmail.com" class="text-red-link">phamtrunghau231@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    <span class="text-gray-300">0778528715</span>
+                </div>
+                <div class="contact-item">
+                    <!-- Icon for Momo - using a generic phone/wallet icon as a placeholder -->
+                    <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 11-4 0 2 2 0 014 0z"></path></svg>
+                    <span class="text-gray-300">Momo: 0778528715</span>
+                </div>
+                <div class="contact-item">
+                    <!-- Icon for Bank Account - using a generic bank/credit card icon as a placeholder -->
+                    <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10v6a2 2 0 002 2h14a2 2 0 002-2v-6M3 10V6a2 2 0 012-2h14a2 2 0 012 2v4M3 10h18M7 15h1m4 0h1m-7 4h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span class="text-gray-300">Số tài khoản: 123456200789 MB BANK</span>
+                </div>
+                <div class="contact-item">
+                    <!-- Using the same icon style for Facebook link -->
+                    <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    <a href="https://www.facebook.com/phamhaudeptraihihi" target="_blank" class="text-red-link">Facebook của Hậu</a>
+                </div>
+                <div class="contact-item">
+                    <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    <a href="https://github.com/howdeeptry/" target="_blank" class="text-red-link">GitHub của Hậu</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills/Interests Section -->
+        <div>
+            <h2 class="text-2xl section-title">Kỹ năng & Kinh nghiệm</h2>
+            <p class="text-gray-300 leading-relaxed mb-4">
+                Với vai trò là một người giao dịch trung gian lâu năm, Hậu đã tích lũy được một kho tàng kinh nghiệm quý báu trong lĩnh vực buôn bán tài khoản game. Anh ấy không chỉ đơn thuần là người kết nối giữa người mua và người bán, mà còn là một chuyên gia trong việc đánh giá giá trị tài khoản, nhận diện các dấu hiệu lừa đảo tiềm ẩn và đảm bảo mọi giao dịch diễn ra an toàn, minh bạch tuyệt đối.
+                <br><br>
+                Kinh nghiệm thực chiến đã giúp Hậu phát triển khả năng đàm phán, giải quyết vấn đề nhanh chóng và xây dựng niềm tin vững chắc với cả hai bên. Anh ấy luôn cập nhật xu hướng thị trường, hiểu rõ tâm lý người chơi và cam kết mang lại sự hài lòng tối đa cho mỗi khách hàng. Đây không chỉ là kỹ năng mà còn là niềm đam mê, giúp Hậu duy trì vị thế là một trong những GDV uy tín hàng đầu.
+            </p>
+            <h3 class="text-xl text-red-500 font-semibold mb-2">Sở thích</h3>
+            <ul class="list-disc list-inside text-gray-300 space-y-1">
+                <li>Nghiên cứu thị trường game và các tựa game mới</li>
+                <li>Phân tích chiến lược giao dịch hiệu quả</li>
+                <li>Xây dựng cộng đồng game thủ uy tín</li>
+                <li>Chơi game và trải nghiệm các loại tài khoản</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
